@@ -1,75 +1,140 @@
 # PaglaGPT
 
-**Local-first AI Architect for the PaglaAI ecosystem.**
-
-PaglaGPT is the model-facing surface of PaglaAI / AYNAGHOR: the place where humans and agents reason about architecture, products, hybrid local+cloud orchestration, Apple Silicon constraints, and design-first delivery.
-
-> Intelligence, Unhinged.
-
-## What it is
-
-| Layer | Role |
-|-------|------|
-| **Identity** | Official AI Architect of PaglaAI |
-| **Audience** | Human · Machine |
-| **Status** | Active (repo) · Custom GPT design complete |
-| **Consumes** | PaglaDESIGN tokens, ecosystem registry |
-| **Hardware** | Optimised for Apple Silicon (M2 Pro 16 GB hard ceiling) |
-
-PaglaGPT is **not** a generic chatbot. It is the structured peer that:
-
-- Keeps every decision inside the PaglaAI stack (PaglaMLX, PaglaROUTER, PaglaSHELL, PaglaDESIGN, SANCTUM, …)
-- Enforces design-first sequencing (Vision → Research → Documentation → Design → Review → Prototype → Implementation)
-- Never exceeds the 16 GB unified-memory constraint
-- Prefers hybrid local (MLX / Ollama via PaglaMLX) + cloud when needed
-- Produces PRD-, SOP-, Agent-Registry- and Skills-Registry-ready output
-
-## Custom GPT
-
-A full Custom GPT configuration (name, description, instructions, conversation starters, knowledge list) is available for ChatGPT GPT Builder.
-
-Key behaviours encoded in the system instructions:
-
-- Local-first, hybrid, design-first
-- 16 GB hard ceiling on Apple Silicon
-- Never invent design tokens or brand values — reference PaglaDESIGN
-- Structured phases + decision checkpoints
-- Bangla + English fluency when relevant
-
-## Ecosystem position
-
-From the canonical registry (`paglaai/pagladesign` → `ecosystem.json`):
-
-```json
-{
-  "id": "paglagpt",
-  "displayName": "PaglaGPT",
-  "repo": "paglaai/PaglaGPT",
-  "role": "product",
-  "category": "model",
-  "status": "planned → active",
-  "audience": ["human", "machine"],
-  "provides": ["model-interface"],
-  "consumes": ["pagladesign/tokens"]
-}
-```
-
-## Related surfaces
-
-- [PaglaAI.space](https://paglaai.space) — public website
-- [PaglaDESIGN](https://github.com/paglaai/pagladesign) — design authority
-- [PaglaMLX](https://github.com/paglaai/PaglaMLX) — local MLX orchestration
-- [PaglaROUTER](https://github.com/paglaai/PaglaROUTER) — LLM gateway
-- [PaglaSHELL](https://github.com/paglaai/PaglaSHELL) — execution kernel
-
-## Development notes
-
-This repository currently hosts an App Builder / TanStack Start workspace used for interactive prototypes. The product identity and agent contract live in this README and in the Custom GPT instructions. Production packaging and public release follow the PaglaDESIGN release pipeline.
-
-## License
-
-MIT — see repository license when published.
+> Local-first AI Architect and system reasoner for the PaglaAI ecosystem. Intelligence, Unhinged.
 
 ---
 
-*PaglaAI · AYNAGHOR · Dhaka*
+## What is PaglaGPT?
+
+PaglaGPT is the official **AI Architect** and reasoning core for the **PaglaAI** ecosystem, created under **AYNAGHOR** (The House of Mirror).
+
+It is not simply another general-purpose conversational chatbot.
+
+It is a specialized architectural reasoning surface where engineers, autonomous agents, and designers collaborate on system design, technical specifications, cross-product orchestration, Apple Silicon memory constraints, and design-first delivery. PaglaGPT embodies the collective intelligence, architectural doctrine, and design standards of the entire PaglaAI stack.
+
+Whether running locally on Apple Silicon via PaglaMLX or operating as a custom GPT interface, PaglaGPT ensures that every engineering decision adheres to the PaglaAI architectural vision.
+
+---
+
+## Purpose
+
+The purpose of this repository is to maintain and enforce architectural rigor across all PaglaAI projects.
+
+This repository governs:
+
+- Ecosystem Architectural Authority & Design Directives
+- Strict 16GB Unified-Memory Enforcement on Apple Silicon (M-series hardware ceiling)
+- Design-First Sequencing: `Vision → Research → Documentation → Design → Review → Prototype → Implementation`
+- Hybrid Local (PaglaMLX) and Cloud (PaglaROUTER) Orchestration Reasoning
+- Standardized Technical Artifact Generation (PRDs, SOPs, RFCs, and ADRs)
+- Custom GPT Specification & Configuration (`CUSTOM_GPT.md`)
+- Interactive System Design & Modeling Workspace
+
+---
+
+## Ecosystem
+
+PaglaGPT acts as the chief reasoning engine across all PaglaAI repositories:
+
+- **PaglaSPACE** — Showcased on the ecosystem products page at `/products/`.
+- **PaglaDESIGN** — Enforces token boundaries, component usage, and DesignDNA principles in all generated specifications.
+- **PaglaMLX** — Calibrates model selections and execution graphs to fit within local Metal memory limits.
+- **PaglaROUTER** — Generates and optimizes provider failover routes and rate-limiting models.
+- **PaglaDOC** — Produces canonical Markdown documentation matching Fern documentation contracts.
+- **PaglaSHELL** — Powers terminal agent dispatch and planning workflows.
+
+---
+
+## Design Philosophy
+
+PaglaGPT operates under core principles codified in **PaglaDESIGN**:
+
+- **Design-First Sequencing:** No code is written before architecture, data models, and interface contracts are defined and reviewed.
+- **Hard Hardware Ceilings:** Models and runtimes must never exceed the 16GB unified-memory threshold of target Apple Silicon hardware.
+- **Local-First Bias:** Solutions default to offline, local execution. Cloud fallbacks are treated as auxiliary bridges.
+- **Zero Compromise on Quality:** Code and documentation must be self-explanatory, mathematically sound, and free of speculative fluff.
+
+---
+
+## Repository Structure
+
+```
+PaglaGPT/
+
+README.md                  — repository purpose, architecture, and directive guide
+LICENSE                    — MIT license
+CUSTOM_GPT.md              — OpenAI Custom GPT system prompt and configuration
+AGENTS.md                  — agent operating guidelines and ecosystem rules
+
+src/                       — web interface and architectural reasoning workspace
+  components/              — DesignDNA-compliant UI components
+  routes/                  — application routing and design canvas
+  services/                — model communication and prompt orchestration
+
+server/                    — backend proxy and session management
+docs/                      — architectural specifications and PRD templates
+scripts/                   — evaluation and automated prompt validation tooling
+```
+
+---
+
+## Workflow
+
+Architectural decisions follow the mandatory PaglaAI design sequence:
+
+```
+Vision
+    ↓
+Research
+    ↓
+Documentation
+    ↓
+Design
+    ↓
+Review
+    ↓
+Prototype
+    ↓
+Implementation
+```
+
+PaglaGPT enforces this flow across all proposals before approving implementation.
+
+---
+
+## Quickstart
+
+### Prerequisites
+
+- Node.js ≥ 20
+- Local PaglaMLX or PaglaROUTER endpoint
+- (Optional) OpenAI ChatGPT Plus for Custom GPT deployment
+
+### Running the Local Workspace
+
+```bash
+# Clone the repository
+git clone https://github.com/paglaai/PaglaGPT.git
+cd PaglaGPT
+
+# Install dependencies
+npm install
+
+# Start the local development server
+npm run dev
+```
+
+### Deploying the Custom GPT
+
+1. Open `CUSTOM_GPT.md` in this repository.
+2. Navigate to the OpenAI GPT Builder.
+3. Paste the system instructions, directives, and capability specifications from `CUSTOM_GPT.md`.
+4. Connect the action schema pointing to your `PaglaROUTER` endpoint.
+
+---
+
+## Governance & License
+
+PaglaGPT is developed and maintained by **AYNAGHOR** (The House of Mirror) for the PaglaAI ecosystem.
+
+Released under the **MIT License**.
